@@ -283,6 +283,53 @@ async def prepare_cookies(account_name: str, provider_config, user_cookies: dict
 	return {**waf_cookies, **user_cookies}
 
 
+def refresh_access_token(client, account_name: str, provider_config, headers: dict) -> str | None:
+	"""使用 refresh cookie 换取短期 Bearer JWT。"""
+	# shortcut: rotated new_api_refresh cookie is not persisted back to config/profile, upgrade to PAT or capture access_token in browser if session gets revoked
+	refresh_url = f'{provider_config.domain}{provider_config.auth_refresh_path}'
+	refresh_headers = headers.copy()
+	refresh_headers['Cache-Control'] = 'no-cache, no-store'
+
+	print(f'[AUTH] {account_name}: Refreshing access token')
+	try:
+		response = client.post(refresh_url, headers=refresh_headers, timeout=30)
+	except Exception as e:
+		print(f'[FAILED] {account_name}: Failed to refresh access token - {str(e)[:50]}...')
+		return None
+
+	if response.status_code != 200:
+		error_detail = f'HTTP {response.status_code}'
+		try:
+			payload = response.json()
+			if isinstance(payload, dict):
+				code = payload.get('code')
+				message = payload.get('message') or payload.get('msg')
+				if code or message:
+					error_detail = f'{error_detail} ({code or message})'
+		except json.JSONDecodeError:
+			pass
+		print(f'[FAILED] {account_name}: Failed to refresh access token - {error_detail}')
+		return None
+
+	try:
+		payload = response.json()
+	except json.JSONDecodeError:
+		print(f'[FAILED] {account_name}: Failed to refresh access token - Invalid JSON response')
+		return None
+
+	data = payload.get('data') if isinstance(payload, dict) else None
+	access_token = data.get('access_token') if isinstance(data, dict) else None
+	if not (isinstance(payload, dict) and payload.get('success') is True and isinstance(access_token, str) and access_token):
+		error_msg = payload.get('message') or payload.get('msg') or 'Missing access_token' if isinstance(payload, dict) else 'Invalid response'
+		print(f'[FAILED] {account_name}: Failed to refresh access token - {error_msg}')
+		return None
+
+	token_type = data.get('token_type') if isinstance(data, dict) else None
+	scheme = token_type.strip() if isinstance(token_type, str) and token_type.strip() else 'Bearer'
+	print(f'[SUCCESS] {account_name}: Refreshed access token')
+	return f'{scheme} {access_token}'
+
+
 def execute_check_in(client, account_name: str, provider_config, headers: dict):
 	"""执行签到请求"""
 	print(f'[NETWORK] {account_name}: Executing check-in')
@@ -453,6 +500,13 @@ def run_check_in_requests(
 			api_user = api_user_override or account.api_user
 			if api_user:
 				headers[provider_config.api_user_key] = api_user
+
+			auth_refresh_path = getattr(provider_config, 'auth_refresh_path', None)
+			if auth_refresh_path:
+				authorization = refresh_access_token(client, account_name, provider_config, headers)
+				if not authorization:
+					return False, None, None
+				headers['Authorization'] = authorization
 
 			user_info_url = f'{provider_config.domain}{provider_config.user_info_path}'
 			user_info_before = get_user_info(client, headers, user_info_url)
