@@ -364,7 +364,16 @@ def execute_check_in(client, account_name: str, provider_config, headers: dict):
 				print(f'[FAILED] {account_name}: Check-in failed - Invalid response format')
 				return False
 	else:
-		print(f'[FAILED] {account_name}: Check-in failed - HTTP {response.status_code}')
+		error_detail = f'HTTP {response.status_code}'
+		try:
+			result = response.json()
+			if isinstance(result, dict):
+				detail = result.get('message') or result.get('msg') or result.get('code')
+				if detail:
+					error_detail = f'{error_detail} - {detail}'
+		except json.JSONDecodeError:
+			pass
+		print(f'[FAILED] {account_name}: Check-in failed - {error_detail}')
 		return False
 
 
@@ -415,11 +424,14 @@ async def check_in_account(account: AccountConfig, account_index: int, app_confi
 
 	print(f'[INFO] {account_name}: Using provider "{account.provider}" ({provider_config.domain})')
 
-	# 邮箱密码优先
+	# PAT 优先，其次邮箱密码，最后 session cookies
 	all_cookies = None
 	resolved_api_user: str | None = None
 	auth_method = None
-	if account.has_login_credentials():
+	if account.has_access_token():
+		all_cookies = await prepare_cookies(account_name, provider_config, {})
+		auth_method = 'access token (PAT)'
+	elif account.has_login_credentials():
 		print(f'[INFO] {account_name}: Attempting email/password login (priority)...')
 		assert account.email is not None and account.password is not None
 		login_result = await login_with_credentials(
@@ -444,9 +456,8 @@ async def check_in_account(account: AccountConfig, account_index: int, app_confi
 		all_cookies = await prepare_cookies(account_name, provider_config, user_cookies)
 		auth_method = 'session cookies'
 
-	if not all_cookies:
+	if all_cookies is None:
 		return False, None, None
-
 	print(f'[AUTH] {account_name}: Using auth method -> {auth_method}')
 
 	return run_check_in_requests(
@@ -501,12 +512,17 @@ def run_check_in_requests(
 			if api_user:
 				headers[provider_config.api_user_key] = api_user
 
-			auth_refresh_path = getattr(provider_config, 'auth_refresh_path', None)
-			if auth_refresh_path:
-				authorization = refresh_access_token(client, account_name, provider_config, headers)
-				if not authorization:
-					return False, None, None
-				headers['Authorization'] = authorization
+			access_token = getattr(account, 'access_token', None)
+			if isinstance(access_token, str) and access_token.strip():
+				token = access_token.strip()
+				headers['Authorization'] = token if token.lower().startswith('bearer ') else f'Bearer {token}'
+			else:
+				auth_refresh_path = getattr(provider_config, 'auth_refresh_path', None)
+				if auth_refresh_path:
+					authorization = refresh_access_token(client, account_name, provider_config, headers)
+					if not authorization:
+						return False, None, None
+					headers['Authorization'] = authorization
 
 			user_info_url = f'{provider_config.domain}{provider_config.user_info_path}'
 			user_info_before = get_user_info(client, headers, user_info_url)
