@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T00:53:17Z",
+  "generated_at": "2026-12-09T09:05:07Z",
   "accounts": [
     {
       "id": "957d2b328823b676",
@@ -15,32 +15,32 @@
       "name": "L-hapic",
       "provider": "anyrouter",
       "checkin_success": true,
-      "balance": 3049.42,
-      "total_usage": 6749.18
+      "balance": 2958.53,
+      "total_usage": 6840.07
     },
     {
       "id": "a0d1fed253d03d84",
       "name": "L-hitechrvip",
       "provider": "anyrouter",
       "checkin_success": true,
-      "balance": 4002.3,
-      "total_usage": 172.7
+      "balance": 3986.68,
+      "total_usage": 188.32
     },
     {
       "id": "8a4704a2f052cbb8",
       "name": "G-hitechrvip-sys",
       "provider": "anyrouter",
       "checkin_success": true,
-      "balance": 1872.97,
-      "total_usage": 9763.97
+      "balance": 1741.73,
+      "total_usage": 9895.21
     },
     {
       "id": "b0eeb51188d9977b",
       "name": "QL-github",
       "provider": "anyrouter",
       "checkin_success": true,
-      "balance": 2827.86,
-      "total_usage": 5272.14
+      "balance": 2770.55,
+      "total_usage": 5329.45
     }
   ]
 }
