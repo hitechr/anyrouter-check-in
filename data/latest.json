@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T13:01:36Z",
+  "generated_at": "2026-12-14T18:21:17Z",
   "accounts": [
     {
       "id": "957d2b328823b676",
@@ -23,8 +23,8 @@
       "name": "L-hitechrvip",
       "provider": "anyrouter",
       "checkin_success": true,
-      "balance": 3996.04,
-      "total_usage": 303.96
+      "balance": 3992.01,
+      "total_usage": 307.99
     },
     {
       "id": "8a4704a2f052cbb8",
