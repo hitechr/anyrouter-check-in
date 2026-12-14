@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-14T08:01:28Z",
+  "updated_at": "2026-12-14T09:01:28Z",
   "snapshots": [
     {
       "date": "2026-07-30",
@@ -17699,31 +17699,31 @@
     {
       "date": "2026-12-14",
       "schema_version": 1,
-      "generated_at": "2026-12-14T08:01:28Z",
+      "generated_at": "2026-12-14T09:01:28Z",
       "accounts": [
         {
           "id": "957d2b328823b676",
           "name": "G-hitechr",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 4260.78,
-          "total_usage": 8037.09
+          "balance": 4257.8,
+          "total_usage": 8040.07
         },
         {
           "id": "24683b72d437e15a",
           "name": "L-hapic",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 2838.8,
-          "total_usage": 7084.8
+          "balance": 2829.88,
+          "total_usage": 7093.72
         },
         {
           "id": "a0d1fed253d03d84",
           "name": "L-hitechrvip",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 4021.57,
-          "total_usage": 278.43
+          "balance": 4017.29,
+          "total_usage": 282.71
         },
         {
           "id": "8a4704a2f052cbb8",
@@ -17738,8 +17738,8 @@
           "name": "QL-github",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 2534.44,
-          "total_usage": 5690.56
+          "balance": 2527.8,
+          "total_usage": 5697.2
         }
       ],
       "opening_generated_at": "2026-12-14T01:44:23Z",
