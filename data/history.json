@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-16T10:49:30Z",
+  "updated_at": "2026-12-16T11:01:37Z",
   "snapshots": [
     {
       "date": "2026-07-30",
@@ -17965,7 +17965,7 @@
     {
       "date": "2026-12-16",
       "schema_version": 1,
-      "generated_at": "2026-12-16T10:49:30Z",
+      "generated_at": "2026-12-16T11:01:37Z",
       "accounts": [
         {
           "id": "957d2b328823b676",
@@ -18004,8 +18004,8 @@
           "name": "QL-github",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 2545.45,
-          "total_usage": 5729.55
+          "balance": 2544.88,
+          "total_usage": 5730.12
         }
       ],
       "opening_generated_at": "2026-12-15T18:06:10Z",
