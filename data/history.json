@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-16T12:01:42Z",
+  "updated_at": "2026-12-16T13:01:47Z",
   "snapshots": [
     {
       "date": "2026-07-30",
@@ -17965,7 +17965,7 @@
     {
       "date": "2026-12-16",
       "schema_version": 1,
-      "generated_at": "2026-12-16T12:01:42Z",
+      "generated_at": "2026-12-16T13:01:47Z",
       "accounts": [
         {
           "id": "957d2b328823b676",
@@ -17996,8 +17996,8 @@
           "name": "G-hitechrvip-sys",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 1780.35,
-          "total_usage": 10031.59
+          "balance": 1779.76,
+          "total_usage": 10032.18
         },
         {
           "id": "b0eeb51188d9977b",
