@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-17T13:01:42Z",
+  "updated_at": "2026-12-17T17:16:58Z",
   "snapshots": [
     {
       "date": "2026-07-30",
@@ -18182,6 +18182,139 @@
           "checkin_success": true,
           "balance": 2541.54,
           "total_usage": 5733.46
+        }
+      ],
+      "closing_generated_at": "2026-12-17T17:16:58Z",
+      "closing_accounts": [
+        {
+          "id": "957d2b328823b676",
+          "name": "G-hitechr",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 4287.11,
+          "total_usage": 8085.76
+        },
+        {
+          "id": "24683b72d437e15a",
+          "name": "L-hapic",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 2724.78,
+          "total_usage": 7273.82
+        },
+        {
+          "id": "a0d1fed253d03d84",
+          "name": "L-hitechrvip",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 4032.29,
+          "total_usage": 342.71
+        },
+        {
+          "id": "8a4704a2f052cbb8",
+          "name": "G-hitechrvip-sys",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 1690.53,
+          "total_usage": 10146.41
+        },
+        {
+          "id": "b0eeb51188d9977b",
+          "name": "QL-github",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 2562.0,
+          "total_usage": 5738.0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "schema_version": 1,
+      "generated_at": "2026-12-17T17:16:58Z",
+      "accounts": [
+        {
+          "id": "957d2b328823b676",
+          "name": "G-hitechr",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 4287.11,
+          "total_usage": 8085.76
+        },
+        {
+          "id": "24683b72d437e15a",
+          "name": "L-hapic",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 2724.78,
+          "total_usage": 7273.82
+        },
+        {
+          "id": "a0d1fed253d03d84",
+          "name": "L-hitechrvip",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 4032.29,
+          "total_usage": 342.71
+        },
+        {
+          "id": "8a4704a2f052cbb8",
+          "name": "G-hitechrvip-sys",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 1690.53,
+          "total_usage": 10146.41
+        },
+        {
+          "id": "b0eeb51188d9977b",
+          "name": "QL-github",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 2562.0,
+          "total_usage": 5738.0
+        }
+      ],
+      "opening_generated_at": "2026-12-17T17:16:58Z",
+      "opening_accounts": [
+        {
+          "id": "957d2b328823b676",
+          "name": "G-hitechr",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 4287.11,
+          "total_usage": 8085.76
+        },
+        {
+          "id": "24683b72d437e15a",
+          "name": "L-hapic",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 2724.78,
+          "total_usage": 7273.82
+        },
+        {
+          "id": "a0d1fed253d03d84",
+          "name": "L-hitechrvip",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 4032.29,
+          "total_usage": 342.71
+        },
+        {
+          "id": "8a4704a2f052cbb8",
+          "name": "G-hitechrvip-sys",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 1690.53,
+          "total_usage": 10146.41
+        },
+        {
+          "id": "b0eeb51188d9977b",
+          "name": "QL-github",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 2562.0,
+          "total_usage": 5738.0
         }
       ]
     }
