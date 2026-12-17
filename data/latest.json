@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T04:01:27Z",
+  "generated_at": "2026-12-17T04:18:48Z",
   "accounts": [
     {
       "id": "957d2b328823b676",
@@ -31,16 +31,16 @@
       "name": "G-hitechrvip-sys",
       "provider": "anyrouter",
       "checkin_success": true,
-      "balance": 1700.66,
-      "total_usage": 10136.28
+      "balance": 1695.65,
+      "total_usage": 10141.29
     },
     {
       "id": "b0eeb51188d9977b",
       "name": "QL-github",
       "provider": "anyrouter",
       "checkin_success": true,
-      "balance": 2565.55,
-      "total_usage": 5734.45
+      "balance": 2565.39,
+      "total_usage": 5734.61
     }
   ]
 }
