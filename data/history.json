@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-17T03:01:33Z",
+  "updated_at": "2026-12-17T04:01:27Z",
   "snapshots": [
     {
       "date": "2026-07-30",
@@ -18098,15 +18098,15 @@
     {
       "date": "2026-12-17",
       "schema_version": 1,
-      "generated_at": "2026-12-17T03:01:33Z",
+      "generated_at": "2026-12-17T04:01:27Z",
       "accounts": [
         {
           "id": "957d2b328823b676",
           "name": "G-hitechr",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 4296.89,
-          "total_usage": 8075.98
+          "balance": 4296.27,
+          "total_usage": 8076.6
         },
         {
           "id": "24683b72d437e15a",
@@ -18121,24 +18121,24 @@
           "name": "L-hitechrvip",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 4034.55,
-          "total_usage": 340.45
+          "balance": 4033.91,
+          "total_usage": 341.09
         },
         {
           "id": "8a4704a2f052cbb8",
           "name": "G-hitechrvip-sys",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 1736.44,
-          "total_usage": 10100.51
+          "balance": 1700.66,
+          "total_usage": 10136.28
         },
         {
           "id": "b0eeb51188d9977b",
           "name": "QL-github",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 2566.0,
-          "total_usage": 5734.0
+          "balance": 2565.55,
+          "total_usage": 5734.45
         }
       ],
       "opening_generated_at": "2026-12-16T20:07:49Z",
