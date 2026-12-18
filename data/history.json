@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-18T01:01:31Z",
+  "updated_at": "2026-12-18T01:26:08Z",
   "snapshots": [
     {
       "date": "2026-07-30",
@@ -18231,7 +18231,7 @@
     {
       "date": "2026-12-18",
       "schema_version": 1,
-      "generated_at": "2026-12-18T01:01:31Z",
+      "generated_at": "2026-12-18T01:26:08Z",
       "accounts": [
         {
           "id": "957d2b328823b676",
@@ -18267,11 +18267,19 @@
         },
         {
           "id": "b0eeb51188d9977b",
+          "name": "QQ-github",
+          "provider": "anyrouter",
+          "checkin_success": true,
+          "balance": 2586.7,
+          "total_usage": 5738.3
+        },
+        {
+          "id": "3957fb2b034d9943",
           "name": "QL-github",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 2586.86,
-          "total_usage": 5738.14
+          "balance": 49.35,
+          "total_usage": 2550.65
         }
       ],
       "opening_generated_at": "2026-12-17T17:16:58Z",

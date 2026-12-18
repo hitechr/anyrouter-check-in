@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T01:01:31Z",
+  "generated_at": "2026-12-18T01:26:08Z",
   "accounts": [
     {
       "id": "957d2b328823b676",
@@ -36,11 +36,19 @@
     },
     {
       "id": "b0eeb51188d9977b",
+      "name": "QQ-github",
+      "provider": "anyrouter",
+      "checkin_success": true,
+      "balance": 2586.7,
+      "total_usage": 5738.3
+    },
+    {
+      "id": "3957fb2b034d9943",
       "name": "QL-github",
       "provider": "anyrouter",
       "checkin_success": true,
-      "balance": 2586.86,
-      "total_usage": 5738.14
+      "balance": 49.35,
+      "total_usage": 2550.65
     }
   ]
 }
