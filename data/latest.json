@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T10:01:41Z",
+  "generated_at": "2026-12-18T10:15:52Z",
   "accounts": [
     {
       "id": "957d2b328823b676",
       "name": "G-hitechr",
       "provider": "anyrouter",
       "checkin_success": true,
-      "balance": 4292.21,
-      "total_usage": 8105.66
+      "balance": 4291.53,
+      "total_usage": 8106.34
     },
     {
       "id": "24683b72d437e15a",
