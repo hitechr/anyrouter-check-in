@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-22T04:01:44Z",
+  "updated_at": "2026-12-22T05:01:42Z",
   "snapshots": [
     {
       "date": "2026-07-30",
@@ -18851,7 +18851,7 @@
     {
       "date": "2026-12-22",
       "schema_version": 1,
-      "generated_at": "2026-12-22T04:01:44Z",
+      "generated_at": "2026-12-22T05:01:42Z",
       "accounts": [
         {
           "id": "957d2b328823b676",
@@ -18882,16 +18882,16 @@
           "name": "G-hitechrvip-sys",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 1793.27,
-          "total_usage": 10168.67
+          "balance": 1791.14,
+          "total_usage": 10170.81
         },
         {
           "id": "b0eeb51188d9977b",
           "name": "QQ-github",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 2683.53,
-          "total_usage": 5741.47
+          "balance": 2683.39,
+          "total_usage": 5741.61
         },
         {
           "id": "3957fb2b034d9943",
