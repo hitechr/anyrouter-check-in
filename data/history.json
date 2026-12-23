@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-23T04:01:47Z",
+  "updated_at": "2026-12-23T04:28:57Z",
   "snapshots": [
     {
       "date": "2026-07-30",
@@ -19008,15 +19008,15 @@
     {
       "date": "2026-12-23",
       "schema_version": 1,
-      "generated_at": "2026-12-23T04:01:47Z",
+      "generated_at": "2026-12-23T04:28:57Z",
       "accounts": [
         {
           "id": "957d2b328823b676",
           "name": "G-hitechr",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 4382.81,
-          "total_usage": 8140.06
+          "balance": 4381.37,
+          "total_usage": 8141.5
         },
         {
           "id": "24683b72d437e15a",
