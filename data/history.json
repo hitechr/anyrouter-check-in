@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-23T12:01:41Z",
+  "updated_at": "2026-12-23T13:01:48Z",
   "snapshots": [
     {
       "date": "2026-07-30",
@@ -19008,7 +19008,7 @@
     {
       "date": "2026-12-23",
       "schema_version": 1,
-      "generated_at": "2026-12-23T12:01:41Z",
+      "generated_at": "2026-12-23T13:01:48Z",
       "accounts": [
         {
           "id": "957d2b328823b676",
@@ -19031,8 +19031,8 @@
           "name": "L-hitechrvip",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 4165.75,
-          "total_usage": 359.25
+          "balance": 4165.53,
+          "total_usage": 359.47
         },
         {
           "id": "8a4704a2f052cbb8",
