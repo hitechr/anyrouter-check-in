@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-24T07:01:42Z",
+  "updated_at": "2026-12-24T08:01:36Z",
   "snapshots": [
     {
       "date": "2026-07-30",
@@ -19165,7 +19165,7 @@
     {
       "date": "2026-12-24",
       "schema_version": 1,
-      "generated_at": "2026-12-24T07:01:42Z",
+      "generated_at": "2026-12-24T08:01:36Z",
       "accounts": [
         {
           "id": "957d2b328823b676",
@@ -19180,8 +19180,8 @@
           "name": "L-hapic",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 2863.73,
-          "total_usage": 7309.87
+          "balance": 2863.72,
+          "total_usage": 7309.88
         },
         {
           "id": "a0d1fed253d03d84",
@@ -19196,16 +19196,16 @@
           "name": "G-hitechrvip-sys",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 1832.96,
-          "total_usage": 10178.98
+          "balance": 1832.95,
+          "total_usage": 10178.99
         },
         {
           "id": "b0eeb51188d9977b",
           "name": "QQ-github",
           "provider": "anyrouter",
           "checkin_success": true,
-          "balance": 2722.13,
-          "total_usage": 5752.87
+          "balance": 2722.12,
+          "total_usage": 5752.88
         },
         {
           "id": "3957fb2b034d9943",
